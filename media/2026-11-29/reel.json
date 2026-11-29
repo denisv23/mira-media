@@ -1,0 +1,39 @@
+{
+  "theme": "light",
+  "headline": "Çmimet i vendosni ju.\n*Mira nuk i ndryshon.*",
+  "sub": "Shembull: Parukeria Ana, e njëjta pyetje në dy ditë të ndryshme.",
+  "blocks": [
+    {
+      "type": "list",
+      "title": "LISTA JUAJ · SHEMBULL",
+      "rows": [["Prerje flokësh", "700 L"], ["Fön", "500 L"], ["Ngjyrosje", "2000 L"], ["Balayage", "4500 L"]]
+    },
+    {
+      "type": "notif",
+      "app": "whatsapp",
+      "label": "Kliente",
+      "text": "“sa osht ngjyrosja?”",
+      "when": "E martë · 13:05"
+    },
+    {
+      "type": "notif",
+      "app": "whatsapp",
+      "label": "Kliente tjetër",
+      "text": "“Ngjyrosja e flokeve sa kushton te ju?”",
+      "when": "E enjte · 22:40"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {"icon": "list", "title": "2000 L, të dyja herët", "text": "Nga lista juaj. Asnjë çmim i shpikur."}
+      ]
+    },
+    {"type": "spacer"},
+    {"type": "quote", "text": "Lista juaj. *Çmimi juaj.*"}
+  ],
+  "cta": {
+    "headline": "Një listë. E njëjta përgjigje, çdo orë.",
+    "pill": "Provojeni falas për 14 ditë",
+    "note": "Më shkruani MIRA në DM"
+  }
+}

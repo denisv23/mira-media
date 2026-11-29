@@ -1,0 +1,44 @@
+{
+  "theme": "dark",
+  "num": "05 / 07",
+  "headline": "E diel, 10:20.\n*Rezervimi bëhet.*",
+  "sub": "Shembull: berberi në ditën e pushimit.",
+  "blocks": [
+    {
+      "type": "chat",
+      "messages": [
+        {
+          "from": "client",
+          "text": "te henen ne 9 keni vend? sa osht qethja me mjeker",
+          "time": "10:20"
+        },
+        {
+          "from": "mira",
+          "text": "Qethje + mjekër: 800 L. E hënë 09:00 është e lirë. Ta rezervoj?",
+          "time": "10:20"
+        },
+        {
+          "from": "client",
+          "text": "po, faleminderit",
+          "time": "10:21"
+        },
+        {
+          "from": "booked",
+          "title": "U rezervua",
+          "text": "E hënë · 09:00 · Qethje + mjekër"
+        }
+      ]
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "quote",
+      "text": "Ju pushoni të dielën. *Mira rezervon.*"
+    }
+  ],
+  "footer": [
+    "Recepsionistja AI për sallone dhe klinika",
+    "Na ndiqni →"
+  ]
+}
