@@ -11,3 +11,4 @@
 2026-11-26 | post: Një ditë te berberi. Mira, gjithë ditën. | reel: Manikyr në mes. Telefoni bie. | published
 2026-11-27 | post: E premte, 21:50. Kush i përgjigjet? | reel: “A keni vend sot?” Vetëm orët e lira. | published
 2026-11-28 | post: Klientët shkruajnë kur kanë kohë ata. | reel: Ju jeni te pacienti. Telegrami ju mban në dijeni. | published
+2026-11-29 | post: E diel, 10:20. Rezervimi bëhet. | reel: Çmimet i vendosni ju. Mira nuk i ndryshon. | published
