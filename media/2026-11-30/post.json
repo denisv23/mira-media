@@ -1,0 +1,20 @@
+{
+  "theme": "light",
+  "num": "06 / 07",
+  "headline": "Klientja ndryshon orën.\n*Mira gjen një tjetër.*",
+  "sub": "Shembull: një studio thonjsh, e hënë në mëngjes.",
+  "blocks": [
+    {
+      "type": "chat",
+      "messages": [
+        {"from": "client", "text": "mire mengjes, sot ne 5 sdo mundem te vij. ka ndonje ore tjeter kete jave?", "time": "07:05"},
+        {"from": "mira", "text": "Asnjë problem. Këtë javë janë të lira: e mërkurë 17:30 ose e enjte 11:00. Cila ju përshtatet?", "time": "07:05"},
+        {"from": "client", "text": "te merkuren 17:30", "time": "07:06"},
+        {"from": "booked", "title": "U rezervua", "text": "E mërkurë · 17:30 · Manikyr me xhel"}
+      ]
+    },
+    {"type": "spacer"},
+    {"type": "quote", "text": "Takimi lëviz. *Klientja mbetet.*"}
+  ],
+  "footer": ["Recepsionistja AI për sallone dhe klinika", "Na ndiqni →"]
+}

@@ -1,0 +1,48 @@
+{
+  "theme": "dark",
+  "headline": "Të njëjtat tri pyetje.\n*Çdo ditë.*",
+  "sub": "Shembull: një klinikë dentare, mesazhet e zakonshme.",
+  "blocks": [
+    {
+      "type": "big",
+      "text": "24/7",
+      "side": "Pyetjet vijnë në çdo orë. Janë gjithmonë të njëjtat."
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "icon": "clock",
+          "title": "“Deri në sa jeni hapur?”",
+          "text": "Orari juaj, në pak sekonda."
+        },
+        {
+          "icon": "chat",
+          "title": "“Ku ndodheni?”",
+          "text": "Adresa, ashtu siç e keni dhënë ju."
+        },
+        {
+          "icon": "list",
+          "title": "“Sa kushton pastrimi?”",
+          "text": "Çmimi vetëm nga lista juaj."
+        }
+      ]
+    },
+    {
+      "type": "bar",
+      "text": "Ju shkruani vetëm kur duhet vërtet ju."
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "quote",
+      "text": "Mira përgjigjet. *Ju punoni.*"
+    }
+  ],
+  "cta": {
+    "headline": "Ju me pacientët. Mira me pyetjet.",
+    "pill": "Provojeni falas për 14 ditë",
+    "note": "Më shkruani MIRA në DM"
+  }
+}
