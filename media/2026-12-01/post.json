@@ -1,0 +1,44 @@
+{
+  "theme": "dark",
+  "num": "07 / 07",
+  "headline": "Katër pyetje\n*para se ta provoni.*",
+  "sub": "Përgjigje të shkurtra për pronarët e salloneve dhe klinikave.",
+  "blocks": [
+    {
+      "type": "cards",
+      "items": [
+        {
+          "icon": "lang",
+          "title": "Si u flet klientëve?",
+          "text": "Në shqip, siç shkruajnë ata: “sa osht”, “ne 9”."
+        },
+        {
+          "icon": "list",
+          "title": "Nga i merr çmimet?",
+          "text": "Vetëm nga lista që vendosni ju."
+        },
+        {
+          "icon": "send",
+          "title": "Po kur s'e di përgjigjen?",
+          "text": "I thotë klientit që do t'i shkruani ju dhe ju njofton në Telegram."
+        },
+        {
+          "icon": "check",
+          "title": "Sa kushton ta provoj?",
+          "text": "14 ditët e para janë falas."
+        }
+      ]
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "quote",
+      "text": "Pyetje tjetër? *Shkruani MIRA në DM.*"
+    }
+  ],
+  "footer": [
+    "Recepsionistja AI për sallone dhe klinika",
+    "Na ndiqni →"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "theme": "light",
+  "headline": "Dhjetori sapo nisi.\n*Orët e festave mbushen.*",
+  "sub": "Shembull: Parukeria Ana, rezervimet për Vitin e Ri.",
+  "blocks": [
+    {
+      "type": "big",
+      "text": "31.12",
+      "side": "Të gjithë i duan flokët gati para festës."
+    },
+    {
+      "type": "notif",
+      "app": "whatsapp",
+      "label": "Kliente",
+      "text": "“keni vend me 31 ne mengjes? per fon”",
+      "when": "E martë · 12:40"
+    },
+    {
+      "type": "notif",
+      "app": "telegram",
+      "label": "Rezervim i ri",
+      "text": "Fön · e enjte 31.12 · 08:30 · rezervuar nga Mira në WhatsApp.",
+      "when": "E martë · 12:41"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "icon": "calendar",
+          "title": "Vetëm orët e lira",
+          "text": "Mira ofron ato që janë vërtet bosh dhe rezervon direkt në kalendar."
+        },
+        {
+          "icon": "bell",
+          "title": "Kujtesë më 30 dhjetor",
+          "text": "Një ditë para, klientja merr kujtesën në WhatsApp."
+        }
+      ]
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "quote",
+      "text": "Ju bëni flokët. *Mira mban kalendarin.*"
+    }
+  ],
+  "cta": {
+    "headline": "Dhjetor i ngarkuar? Mira përgjigjet dhe rezervon.",
+    "pill": "Provojeni falas për 14 ditë",
+    "note": "Më shkruani MIRA në DM"
+  }
+}
