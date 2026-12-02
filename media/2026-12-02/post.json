@@ -1,40 +1,28 @@
 {
   "theme": "light",
   "num": "01 / 07",
-  "headline": "Nga Fieri,\n*për sallonet tona.*",
-  "sub": "E menduar për mënyrën si punojmë ne.",
+  "headline": "Mira,\n*e thënë me numra.*",
+  "sub": "Pa statistika. Vetëm si punon.",
   "blocks": [
     {
       "type": "big",
-      "text": "FIER",
-      "side": "Baza e Mirës. Punon aty ku punoni ju."
+      "text": "24/7",
+      "side": "Përgjigje në WhatsApp, edhe pas orarit."
     },
     {
-      "type": "cards",
-      "items": [
-        {
-          "icon": "lang",
-          "title": "Shqip",
-          "text": "Edhe pa ë, edhe shkurt: “sa osht”, “ne 9”."
-        },
-        {
-          "icon": "chat",
-          "title": "WhatsApp",
-          "text": "24/7, aty ku klientët ju shkruajnë sot."
-        },
-        {
-          "icon": "send",
-          "title": "Telegram",
-          "text": "Ju merrni njoftimin për çdo rezervim."
-        }
-      ]
+      "type": "big",
+      "text": "0",
+      "side": "Çmime të shpikura. Vetëm lista juaj."
     },
     {
-      "type": "spacer"
+      "type": "big",
+      "text": "1",
+      "side": "Ditë para takimit vjen kujtesa."
     },
     {
-      "type": "quote",
-      "text": "Një recepsioniste *nga këtu.*"
+      "type": "big",
+      "text": "14",
+      "side": "Ditë falas për ta provuar."
     }
   ],
   "footer": [

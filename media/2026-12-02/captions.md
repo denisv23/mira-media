@@ -1,16 +1,18 @@
 # 2026-12-02
 
-## Post (11:00) — Nga Fieri, për sallonet tona.
+## Post (11:00) — Mira, e thënë me numra.
 
-Mira e ka bazën në Fier dhe është menduar për sallonet dhe klinikat tona, për mënyrën si punojmë dhe si shkruajmë ne.
+Mira e thënë me katër numra, pa statistika, vetëm si punon.
 
-U përgjigjet klientëve tuaj në WhatsApp, 24/7, në shqip, edhe kur ata shkruajnë shkurt e pa ë: “sa osht”, “ne 9”, “te shtunen”. Çmimet i merr vetëm nga lista që vendosni ju dhe rezervon vetëm në orët që janë vërtet të lira.
+24/7: u përgjigjet klientëve tuaj në WhatsApp, në shqip, edhe pasi e keni mbyllur sallonin.
 
-Ju merrni njoftimin në Telegram për çdo rezervim, dhe çdo të hënë përmbledhjen e javës.
+0 çmime të shpikura: Mira u jep klientëve vetëm çmimet nga lista që keni vendosur ju. Kur pyetja nuk është në listë, ju njofton në Telegram.
+
+1 ditë para takimit, klienti merr kujtesën. Dhe 14: ditët që e provoni pa paguar.
 
 Provojeni falas për 14 ditë. Më shkruani MIRA në DM.
 
-#fier #shqiperi #sallon #parukeri #klinike #biznesivogel
+#sallon #parukeri #klinike #biznesivogel #fier #shqiperi
 
 ## Reel (19:00) — Nëna dhe vajza. Një mesazh, dy orë.
 
