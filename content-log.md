@@ -14,3 +14,4 @@
 2026-11-29 | post: E diel, 10:20. Rezervimi bëhet. | reel: Çmimet i vendosni ju. Mira nuk i ndryshon. | published
 2026-11-30 | post: Klientja ndryshon orën. Mira gjen një tjetër. | reel: Të njëjtat tri pyetje. Çdo ditë. | published
 2026-12-01 | post: Katër pyetje para se ta provoni. | reel: Dhjetori sapo nisi. Orët e festave mbushen. | published
+2026-12-02 | post: Mira, e thënë me numra. | reel: Nëna dhe vajza. Një mesazh, dy orë. | published
