@@ -1,0 +1,48 @@
+{
+  "theme": "dark",
+  "headline": "Nëna dhe vajza.\n*Një mesazh, dy orë.*",
+  "sub": "Shembull: një qendër estetike, e mërkurë pasdite.",
+  "blocks": [
+    {
+      "type": "chat",
+      "messages": [
+        {
+          "from": "client",
+          "text": "pershendetje, dua te vij me mamin per pastrim fytyre te shtunen. keni 2 ore njera pas tjetres?",
+          "time": "16:10"
+        },
+        {
+          "from": "mira",
+          "text": "Përshëndetje! Pastrimi i fytyrës: 2.500 L për person. Të shtunën janë të lira 10:00 dhe 11:00. T'i rezervoj të dyja?",
+          "time": "16:10"
+        },
+        {
+          "from": "client",
+          "text": "po, faleminderit!",
+          "time": "16:12"
+        },
+        {
+          "from": "booked",
+          "title": "U rezervua",
+          "text": "E shtunë · 10:00 + 11:00 · Pastrim fytyre ×2"
+        }
+      ]
+    },
+    {
+      "type": "bar",
+      "text": "Ju ishit me një kliente. Njoftimi ju priste në Telegram."
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "quote",
+      "text": "Ju me kremrat. *Mira me kalendarin.*"
+    }
+  ],
+  "cta": {
+    "headline": "Një mesazh. Dy rezervime. Asnjë pritje.",
+    "pill": "Provojeni falas për 14 ditë",
+    "note": "Më shkruani MIRA në DM"
+  }
+}
