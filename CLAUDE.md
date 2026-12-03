@@ -63,6 +63,10 @@ here. Example businesses in visuals must be clearly illustrative (e.g. "Parukeri
    - post → action `publish_media_v2`, params `media: [<post.png URL>]`, `caption`.
    - reel → action `publish_video`, params `video: <reel.mp4 URL>`, `caption`.
    After each, confirm success to Denis in one line. If Zapier errors, retry once, then tell Denis plainly.
+   If `publish_video` returns "Video is still processing", don't retry it: use "Make API Mutating Request" POST
+   `https://graph.facebook.com/v21.0/17841462171311044/media` with body `{"media_type":"REELS","video_url":...,"caption":...}`,
+   wait ~60 s, GET `<container_id>?fields=status_code` until `FINISHED`, then POST `.../17841462171311044/media_publish`
+   with `{"creation_id":"<container_id>"}`. Check `/media` first so nothing is published twice.
 9. Append a line to `content-log.md`: `DATE | post: <headline> | reel: <headline> | status`, commit, push.
 
 If nothing in this file can be done (Zapier disconnected, push refused), tell Denis exactly what broke and stop.

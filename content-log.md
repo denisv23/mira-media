@@ -15,3 +15,4 @@
 2026-11-30 | post: Klientja ndryshon orën. Mira gjen një tjetër. | reel: Të njëjtat tri pyetje. Çdo ditë. | published
 2026-12-01 | post: Katër pyetje para se ta provoni. | reel: Dhjetori sapo nisi. Orët e festave mbushen. | published
 2026-12-02 | post: Mira, e thënë me numra. | reel: Nëna dhe vajza. Një mesazh, dy orë. | published
+2026-12-03 | reel-en: 23:40 – Your salon is closed (voiceover EN, me kërkesë) | published
