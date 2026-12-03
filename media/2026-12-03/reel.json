@@ -1,0 +1,53 @@
+{
+  "theme": "light",
+  "headline": "Ora 22:00.\n*Tre biznese, tre mesazhe.*",
+  "sub": "Berberi, thonjtë, dentisti. Të gjithë kanë mbyllur. Shembull.",
+  "blocks": [
+    {
+      "type": "cards",
+      "items": [
+        {
+          "icon": "calendar",
+          "title": "Berberi · “keni vend neser ne 9?”",
+          "text": "Një orë e lirë, direkt në kalendar."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "icon": "list",
+          "title": "Thonjtë · “sa osht geli?”",
+          "text": "Çmimi vetëm nga lista juaj."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "icon": "chat",
+          "title": "Dentisti · “ku ndodheni sakt?”",
+          "text": "Adresa, ashtu siç e keni dhënë ju."
+        }
+      ]
+    },
+    {
+      "type": "bar",
+      "text": "Takim i ri: e premte 09:00 · Berberi"
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "quote",
+      "text": "Biznes tjetër. *E njëjta Mira.*"
+    }
+  ],
+  "cta": {
+    "headline": "Ju e mbyllni derën. Mira u përgjigjet.",
+    "pill": "Provojeni falas për 14 ditë",
+    "note": "Më shkruani MIRA në DM"
+  }
+}

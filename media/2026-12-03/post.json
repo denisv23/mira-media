@@ -1,0 +1,25 @@
+{
+  "theme": "dark",
+  "num": "04 / 07",
+  "headline": "Pa Mirën.\n*Me Mirën.*",
+  "sub": "Një mesazh pas orarit. Shembull: një studio fizioterapie.",
+  "blocks": [
+    {
+      "type": "notif",
+      "app": "whatsapp",
+      "label": "Mesazh i ri",
+      "text": "keni vend neser pasdite per nje seance?",
+      "when": "E enjte · 21:30"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {"icon": "clock", "title": "Pa Mirën", "text": "Mesazhi pret deri nesër, kur ju hapni studion."},
+        {"icon": "check", "title": "Me Mirën", "text": "Në pak sekonda: çmimi nga lista juaj dhe një orë e lirë. Takimi në kalendar."}
+      ]
+    },
+    {"type": "spacer"},
+    {"type": "quote", "text": "Pacienti nuk pret *deri nesër.*"}
+  ],
+  "footer": ["Recepsionistja AI për sallone dhe klinika", "Na ndiqni →"]
+}
