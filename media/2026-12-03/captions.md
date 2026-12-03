@@ -23,3 +23,15 @@ Për takimin e ri ju vjen njoftimi në Telegram. Bizneset dhe mesazhet në video
 Provojeni falas për 14 ditë. Më shkruani MIRA në DM.
 
 #berber #thonj #klinikedentare #sallon #biznesivogel #fier
+
+## Reel EN (voiceover në anglisht, publikuar me kërkesë të Denis-it)
+
+Ora 23:40. Salloni është mbyllur, por klientët vazhdojnë të shkruajnë.
+
+Mira u përgjigjet në WhatsApp brenda sekondave, në shqip, vetëm me çmimet dhe oraret që keni vendosur ju. Rezervon takimin në një orë të lirë, dhe në mëngjes e gjeni në kalendar.
+
+Kur klienti pyet për diçka që nuk është në listë, Mira nuk hamendëson: ju njofton në Telegram dhe biseda ju pret.
+
+Provojeni falas për 14 ditë. Më shkruani MIRA në DM.
+
+#sallon #parukeri #biznesivogel #fier #shqiperi #recepsioniste
