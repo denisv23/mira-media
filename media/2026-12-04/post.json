@@ -1,0 +1,37 @@
+{
+  "theme": "light",
+  "num": "05 / 07",
+  "headline": "Kafja e parë.\n*Dy takime të reja.*",
+  "sub": "Shembull: një sallon thonjsh, e premte 07:45. Mira u përgjigj natën.",
+  "blocks": [
+    {
+      "type": "notif",
+      "app": "telegram",
+      "label": "Takim i ri",
+      "text": "E shtunë 10:00 · Manikyr me gel",
+      "when": "E enjte · 23:12"
+    },
+    {
+      "type": "notif",
+      "app": "telegram",
+      "label": "Takim i ri",
+      "text": "E shtunë 12:30 · Pedikyr",
+      "when": "E premte · 06:05"
+    },
+    {
+      "type": "bar",
+      "text": "Zgjatje thonjsh? Nuk është në listë. Shkruajini vetë."
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "quote",
+      "text": "Dita nis me *rezervime,* jo me mesazhe pa përgjigje."
+    }
+  ],
+  "footer": [
+    "Recepsionistja AI për sallone dhe klinika",
+    "Na ndiqni →"
+  ]
+}

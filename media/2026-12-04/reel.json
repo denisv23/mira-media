@@ -1,0 +1,59 @@
+{
+  "theme": "dark",
+  "headline": "Çfarë bën Mira.\n*Çfarë nuk bën.*",
+  "sub": "Shkurt dhe ndershëm, para se ta provoni.",
+  "blocks": [
+    {
+      "type": "cards",
+      "items": [
+        {
+          "icon": "chat",
+          "title": "Bën",
+          "text": "U përgjigjet klientëve në WhatsApp, 24/7, me çmimet e listës suaj."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "icon": "calendar",
+          "title": "Bën",
+          "text": "Rezervon vetëm orë të lira dhe e kujton klientin një ditë para."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "icon": "shield",
+          "title": "Nuk bën",
+          "text": "Nuk shpik çmime, shërbime apo orare."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "icon": "bell",
+          "title": "Nuk vendos për ju",
+          "text": "Kur pyetja nuk është në listë, ju njofton në Telegram."
+        }
+      ]
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "quote",
+      "text": "Ju vendosni. *Mira zbaton.*"
+    }
+  ],
+  "cta": {
+    "headline": "Një recepsioniste që e di ku ndalet.",
+    "pill": "Provojeni falas për 14 ditë",
+    "note": "Më shkruani MIRA në DM"
+  }
+}
