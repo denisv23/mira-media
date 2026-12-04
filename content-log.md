@@ -17,3 +17,4 @@
 2026-12-02 | post: Mira, e thënë me numra. | reel: Nëna dhe vajza. Një mesazh, dy orë. | published
 2026-12-03 | reel-en: 23:40 – Your salon is closed (voiceover EN, me kërkesë) | published
 2026-12-03 | post: Pa Mirën. Me Mirën. | reel: Ora 22:00. Tre biznese, tre mesazhe. | published fb
+2026-12-04 | post: Kafja e parë. Dy takime të reja. | reel: Çfarë bën Mira. Çfarë nuk bën. | published fb
