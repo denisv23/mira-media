@@ -1,0 +1,40 @@
+{
+  "theme": "light",
+  "headline": "Takimi është nesër.\n*Kujtesa shkon sot.*",
+  "sub": "Shembull: një berber, takimet e së shtunës.",
+  "blocks": [
+    {
+      "type": "notif",
+      "app": "whatsapp",
+      "label": "Kujtesë nga Mira",
+      "text": "Nesër, e shtunë 10:30: qethje + mjekër. Ju presim!",
+      "when": "E premte · 18:00"
+    },
+    {
+      "type": "notif",
+      "app": "whatsapp",
+      "label": "Klienti",
+      "text": "“ok vij, flm”",
+      "when": "E premte · 18:06"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {"icon": "bell", "title": "Një ditë para", "text": "Mira e kujton çdo klient në WhatsApp, pa telefonata nga ju."}
+      ]
+    },
+    {
+      "type": "cards",
+      "items": [
+        {"icon": "calendar", "title": "Ora nga kalendari", "text": "Kujtesa ka orën dhe shërbimin, ashtu siç janë rezervuar."}
+      ]
+    },
+    {"type": "spacer"},
+    {"type": "quote", "text": "Ju qethni. *Mira kujton.*"}
+  ],
+  "cta": {
+    "headline": "Një ditë para. Çdo takim. Pa telefonata.",
+    "pill": "Provojeni falas për 14 ditë",
+    "note": "Më shkruani MIRA në DM"
+  }
+}

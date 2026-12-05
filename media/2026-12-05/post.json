@@ -1,0 +1,22 @@
+{
+  "theme": "dark",
+  "num": "06 / 07",
+  "headline": "Fjalori i klientëve.\n*Mira e di përmendësh.*",
+  "sub": "Si shkruajnë njerëzit në WhatsApp, dhe çfarë kupton Mira.",
+  "blocks": [
+    {
+      "type": "list",
+      "title": "SI SHKRUHET · ÇFARË DO TË THOTË",
+      "rows": [
+        ["“sa osht”", "Sa kushton?"],
+        ["“ne 9”", "Në orën 9"],
+        ["“te shtunen”", "Të shtunën"],
+        ["“ke vend nesr?”", "Keni orë të lirë nesër?"],
+        ["“ku jeni sakt”", "Ku ndodheni?"]
+      ]
+    },
+    {"type": "spacer"},
+    {"type": "quote", "text": "Shkruajnë shkurt, pa ë. *Mira kupton gjithsesi.*"}
+  ],
+  "footer": ["Recepsionistja AI për sallone dhe klinika", "Na ndiqni →"]
+}
