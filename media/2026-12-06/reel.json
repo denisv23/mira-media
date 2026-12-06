@@ -1,0 +1,45 @@
+{
+  "theme": "dark",
+  "headline": "Dy pacientë.\n*E njëjta orë.*",
+  "sub": "Shembull: një klinikë dentare, ora 10:00 e së shtunës.",
+  "blocks": [
+    {"type": "big", "text": "10:00", "side": "E shtunë · një orë e lirë"},
+    {
+      "type": "notif",
+      "app": "whatsapp",
+      "label": "Pacientja e parë",
+      "text": "“keni vend te shtunen ne 10? per pastrim”",
+      "when": "E enjte · 20:14"
+    },
+    {
+      "type": "list",
+      "title": "KALENDARI · E SHTUNË",
+      "rows": [
+        ["09:00", "Kontroll"],
+        ["10:00", "Pastrim · u rezervua"],
+        ["11:30", "E lirë"],
+        ["13:00", "E lirë"]
+      ]
+    },
+    {
+      "type": "notif",
+      "app": "whatsapp",
+      "label": "Pacienti i dytë",
+      "text": "“te shtunen ne 10 a ka vend?”",
+      "when": "E enjte · 20:17"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {"icon": "calendar", "title": "Ora 10:00 është zënë", "text": "Mira nuk e jep dy herë. I ofron orët e lira: 11:30 ose 13:00."}
+      ]
+    },
+    {"type": "spacer"},
+    {"type": "quote", "text": "Një orë, *një pacient.*"}
+  ],
+  "cta": {
+    "headline": "Vetëm orë të lira. Asnjë rezervim i dyfishtë.",
+    "pill": "Provojeni falas për 14 ditë",
+    "note": "Më shkruani MIRA në DM"
+  }
+}

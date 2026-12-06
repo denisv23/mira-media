@@ -1,0 +1,20 @@
+{
+  "theme": "light",
+  "num": "07 / 07",
+  "headline": "Për kë është\n*Mira?*",
+  "sub": "Për sallone dhe klinika ku klientët shkruajnë në WhatsApp.",
+  "blocks": [
+    {
+      "type": "cards",
+      "items": [
+        {"icon": "users", "title": "Parukeri dhe berberë", "text": "Çmimi i prerjes, i ngjyrosjes, i mjekrës. Një orë e lirë për të shtunën."},
+        {"icon": "check", "title": "Thonj dhe estetikë", "text": "Manikyr, pedikyr, trajtime fytyre: çmimi dhe ora, në pak sekonda."},
+        {"icon": "bell", "title": "Klinika dentare", "text": "Pastrim, kontroll, adresa. Pacienti merr kujtesë një ditë para."},
+        {"icon": "calendar", "title": "Fizioterapi", "text": "Seancat rezervohen vetëm në orët e lira, direkt në kalendar."}
+      ]
+    },
+    {"type": "spacer"},
+    {"type": "quote", "text": "Nëse klientët ju shkruajnë në WhatsApp, *Mira është për ju.*"}
+  ],
+  "footer": ["Recepsionistja AI për sallone dhe klinika", "Na ndiqni →"]
+}
