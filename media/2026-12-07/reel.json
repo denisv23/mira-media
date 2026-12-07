@@ -1,0 +1,18 @@
+{
+  "theme": "light",
+  "headline": "Një e hënë\n*në parukeri.*",
+  "sub": "Shembull. Katër momente, nga 08:05 deri në 21:45.",
+  "blocks": [
+    {"type": "notif", "app": "whatsapp", "label": "Mira i përgjigjet klientes", "text": "Ngjyrosje flokësh: 3.000 L. Të enjten ka vend në 10:00 ose 14:30.", "when": "E hënë · 08:05"},
+    {"type": "notif", "app": "telegram", "label": "Takim i ri", "text": "E enjte 10:00 · Ngjyrosje flokësh", "when": "E hënë · 08:07"},
+    {"type": "notif", "app": "whatsapp", "label": "Kujtesë nga Mira", "text": "Nesër, e martë 11:00: prerje flokësh. Ju presim!", "when": "E hënë · 18:00"},
+    {"type": "notif", "app": "whatsapp", "label": "Mira i përgjigjet klientit", "text": "Nesër jemi hapur 09:00–19:00. Për prerje ka vend në 12:30.", "when": "E hënë · 21:45"},
+    {"type": "spacer"},
+    {"type": "quote", "text": "Ju punoni. *Mira mban radhën.*"}
+  ],
+  "cta": {
+    "headline": "Nga mëngjesi në mbrëmje, çdo mesazh merr përgjigje.",
+    "pill": "Provojeni falas për 14 ditë",
+    "note": "Më shkruani MIRA në DM"
+  }
+}

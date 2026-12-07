@@ -1,0 +1,38 @@
+{
+  "theme": "dark",
+  "num": "01 / 07",
+  "headline": "Çmimin e jep Mira.\n*Këshillën, ju.*",
+  "sub": "Shembull: një qendër estetike, ora 19:42.",
+  "blocks": [
+    {
+      "type": "chat",
+      "messages": [
+        {
+          "from": "client",
+          "text": "sa osht peeling? a ben per lekure te ndjeshme?",
+          "time": "19:42"
+        },
+        {
+          "from": "mira",
+          "text": "Peeling kimik kushton 3.000 L. Për lëkurën e ndjeshme do t'ju përgjigjet vetë specialistja. Ia kalova pyetjen.",
+          "time": "19:42"
+        }
+      ]
+    },
+    {
+      "type": "bar",
+      "text": "Pyetje për lëkurë të ndjeshme. Përgjigjuni vetë."
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "quote",
+      "text": "Mira informon. *Ju këshilloni.*"
+    }
+  ],
+  "footer": [
+    "Recepsionistja AI për sallone dhe klinika",
+    "Na ndiqni →"
+  ]
+}
