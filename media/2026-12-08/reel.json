@@ -1,0 +1,21 @@
+{
+  "theme": "dark",
+  "headline": "Para punës,\n*një seancë e rezervuar.*",
+  "sub": "Shembull: një qendër fizioterapie.",
+  "blocks": [
+    {"type": "big", "text": "06:50", "side": "Qendra hapet në 09:00."},
+    {"type": "chat", "messages": [
+      {"from": "client", "text": "mirmengjes, keni vend sot pas punes? rreth 17:30", "time": "06:50"},
+      {"from": "mira", "text": "Mirëmëngjes! Sot në 17:30 është e zënë, por 18:15 është e lirë. Seanca e fizioterapisë kushton 1.500 L. Ta rezervoj?", "time": "06:50"},
+      {"from": "client", "text": "po 18:15 mire eshte", "time": "06:51"},
+      {"from": "booked", "title": "U rezervua", "text": "Seancë fizioterapie · Sot, 18:15"}
+    ]},
+    {"type": "spacer"},
+    {"type": "quote", "text": "Qendra hapet në 9. *Rezervimet, kur shkruan klienti.*"}
+  ],
+  "cta": {
+    "headline": "Klientët shkruajnë herët. Mira është gati.",
+    "pill": "Provojeni falas për 14 ditë",
+    "note": "Më shkruani MIRA në DM"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "theme": "light",
+  "num": "02 / 07",
+  "headline": "Klientja nuk pret\n*deri nesër.*",
+  "sub": "Shembull: një studio thonjsh, e martë në 21:15.",
+  "blocks": [
+    {
+      "type": "big",
+      "text": "21:15",
+      "side": "Studioja është mbyllur. Klientja shkruan tani."
+    },
+    {
+      "type": "notif",
+      "app": "whatsapp",
+      "label": "Klientja",
+      "text": "sa kushton manikyri me xhel? ka vend te premten pas 5?"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "icon": "list",
+          "title": "Çmimi, nga lista juaj",
+          "text": "Manikyr me xhel: 1.500 L."
+        },
+        {
+          "icon": "calendar",
+          "title": "Vetëm orë të lira",
+          "text": "17:00 është e zënë. E premte, 17:45 është e lirë."
+        }
+      ]
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "quote",
+      "text": "Përgjigja vjen sonte. *Jo nesër në mëngjes.*"
+    }
+  ],
+  "footer": [
+    "Recepsionistja AI për sallone dhe klinika",
+    "Na ndiqni →"
+  ]
+}
