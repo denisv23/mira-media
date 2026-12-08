@@ -21,3 +21,4 @@
 2026-12-05 | post: Fjalori i klientëve. Mira e di përmendësh. | reel: Takimi është nesër. Kujtesa shkon sot. | published fb
 2026-12-06 | post: Për kë është Mira? | reel: Dy pacientë. E njëjta orë. | published fb
 2026-12-07 | post: Çmimin e jep Mira. Këshillën, ju. | reel: Një e hënë në parukeri. | published fb
+2026-12-08 | post: Klientja nuk pret deri nesër. | reel: Para punës, një seancë e rezervuar. | published fb
