@@ -1,0 +1,21 @@
+{
+  "theme": "light",
+  "headline": "Darka me familjen.\n*Telefoni në xhep.*",
+  "sub": "Shembull: një klinikë dentare, e mërkurë mbrëma.",
+  "blocks": [
+    {"type": "big", "text": "20:30", "side": "Klinika është mbyllur. Pacientët shkruajnë."},
+    {"type": "notif", "app": "telegram", "label": "Takim i ri", "text": "E enjte 10:00 · Pastrim dhëmbësh", "when": "E mërkurë · 20:34"},
+    {"type": "notif", "app": "telegram", "label": "Pyetje për ju", "text": "Pacientja pyet për zbardhim. Nuk është në listë. I thashë që do t'i shkruani ju.", "when": "E mërkurë · 20:51"},
+    {"type": "cards", "items": [
+      {"icon": "chat", "title": "Pacientët marrin përgjigje", "text": "Në sekonda, në shqip, nga lista juaj."},
+      {"icon": "send", "title": "Ju merrni njoftimin", "text": "Në Telegram. E lexoni kur të doni."}
+    ]},
+    {"type": "spacer"},
+    {"type": "quote", "text": "Mbrëmja mbetet *e juaja.*"}
+  ],
+  "cta": {
+    "headline": "Ju me familjen. Mira me mesazhet.",
+    "pill": "Provojeni falas për 14 ditë",
+    "note": "Më shkruani MIRA në DM"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "theme": "dark",
+  "num": "03 / 07",
+  "headline": "Videoja e solli.\n*Mira e rezervoi.*",
+  "sub": "Shembull: një berber, e mërkurë në 13:05.",
+  "blocks": [
+    {
+      "type": "notif",
+      "app": "whatsapp",
+      "label": "Klient i ri",
+      "text": "pash videon ne insta. sa e ke qethje me mjeker? ke vend sot pas 6?",
+      "when": "E mërkurë · 13:05"
+    },
+    {
+      "type": "list",
+      "title": "LISTA JUAJ",
+      "rows": [
+        [
+          "Qethje",
+          "500 L"
+        ],
+        [
+          "Mjekër",
+          "300 L"
+        ],
+        [
+          "Qethje + mjekër",
+          "700 L"
+        ]
+      ]
+    },
+    {
+      "type": "bar",
+      "text": "Takim i ri: sot 18:30 · Qethje + mjekër."
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "quote",
+      "text": "Ju me gërshërë. *Mira me mesazhin.*"
+    }
+  ],
+  "footer": [
+    "Recepsionistja AI për sallone dhe klinika",
+    "Na ndiqni →"
+  ]
+}
