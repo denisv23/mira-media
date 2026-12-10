@@ -23,3 +23,4 @@
 2026-12-07 | post: Çmimin e jep Mira. Këshillën, ju. | reel: Një e hënë në parukeri. | published fb
 2026-12-08 | post: Klientja nuk pret deri nesër. | reel: Para punës, një seancë e rezervuar. | published fb
 2026-12-09 | post: Videoja e solli. Mira e rezervoi. | reel: Darka me familjen. Telefoni në xhep. | published fb
+2026-12-10 | post: E shtuna rezervohet të enjten mbrëma. | reel: “??” Klientja po pret ende. | not published (Facebook lock on Zapier app)
