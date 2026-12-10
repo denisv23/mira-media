@@ -1,0 +1,46 @@
+{
+  "theme": "light",
+  "num": "04 / 07",
+  "headline": "E shtuna rezervohet\n*të enjten mbrëma.*",
+  "sub": "Shembull: Parukeria Ana, e enjte mbrëma.",
+  "blocks": [
+    {
+      "type": "big",
+      "text": "20:00",
+      "side": "E enjte. Salloni mbyllet, klientët planifikojnë fundjavën."
+    },
+    {
+      "type": "list",
+      "title": "E SHTUNË · REZERVUAR NGA MIRA",
+      "rows": [
+        [
+          "09:30 · Prerje + fön",
+          "e enjte 20:14"
+        ],
+        [
+          "11:00 · Ngjyrosje",
+          "e enjte 21:02"
+        ],
+        [
+          "15:30 · Fön",
+          "e enjte 22:47"
+        ]
+      ]
+    },
+    {
+      "type": "bar",
+      "text": "3 takime të reja për të shtunën. Të gjitha në orë të lira."
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "quote",
+      "text": "Ju pushoni. *Mira rezervon orët e lira.*"
+    }
+  ],
+  "footer": [
+    "Recepsionistja AI për sallone dhe klinika",
+    "Na ndiqni →"
+  ]
+}

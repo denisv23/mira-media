@@ -1,0 +1,20 @@
+{
+  "theme": "dark",
+  "headline": "“??”\n*Klientja po pret ende.*",
+  "sub": "Shembull: një qendër estetike, e enjte pasdite.",
+  "blocks": [
+    {"type": "notif", "app": "whatsapp", "label": "Klientja", "text": "pershendetje, sa kushton pastrimi i fytyres?", "when": "15:02"},
+    {"type": "notif", "app": "whatsapp", "label": "Klientja", "text": "??", "when": "15:24"},
+    {"type": "notif", "app": "whatsapp", "label": "Klientja", "text": "ok s'ka gje, do shikoj diku tjeter", "when": "15:41"},
+    {"type": "cards", "items": [
+      {"icon": "clock", "title": "Me Mirën: 15:02", "text": "Çmimi nga lista juaj dhe një orë e lirë. Në sekonda."}
+    ]},
+    {"type": "spacer"},
+    {"type": "quote", "text": "Askush s'duhet të shkruajë *dy herë.*"}
+  ],
+  "cta": {
+    "headline": "Ju me klienten në kabinë. Mira me mesazhin.",
+    "pill": "Provojeni falas për 14 ditë",
+    "note": "Më shkruani MIRA në DM"
+  }
+}
