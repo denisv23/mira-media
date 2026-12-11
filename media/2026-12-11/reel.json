@@ -1,0 +1,20 @@
+{
+  "theme": "light",
+  "headline": "Pyet të premten.\n*Rezervon të hënën.*",
+  "sub": "Shembull: një studio thonjsh.",
+  "blocks": [
+    {"type": "notif", "app": "whatsapp", "label": "Kliente", "text": "sa kushton manikyri me xhel?", "when": "E premte · 18:20"},
+    {"type": "cards", "items": [
+      {"icon": "chat", "title": "Mira, në sekonda", "text": "Çmimi nga lista juaj. Klientja thotë: “do e mendoj”."}
+    ]},
+    {"type": "notif", "app": "whatsapp", "label": "Kliente", "text": "ok, e dua te merkuren mbas 4", "when": "E hënë · 10:05"},
+    {"type": "notif", "app": "telegram", "label": "Rezervim i ri", "text": "Manikyr me xhel · e mërkurë 16:30 · rezervuar nga Mira.", "when": "E hënë · 10:05"},
+    {"type": "spacer"},
+    {"type": "quote", "text": "Nuk e humbni *as klienten që mendohet.*"}
+  ],
+  "cta": {
+    "headline": "Klientja shkruan kur është gati. Mira përgjigjet çdo herë.",
+    "pill": "Provojeni falas për 14 ditë",
+    "note": "Më shkruani MIRA në DM"
+  }
+}

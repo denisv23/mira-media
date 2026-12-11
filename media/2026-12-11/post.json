@@ -1,0 +1,18 @@
+{
+  "theme": "dark",
+  "num": "05 / 07",
+  "headline": "Pacienti i ri\n*pyet për gjithçka.*",
+  "sub": "Shembull: një qendër fizioterapie, e premte 17:40.",
+  "blocks": [
+    {"type": "cards", "items": [
+      {"icon": "list", "title": "“sa kushton seanca?”", "text": "Çmimi nga lista juaj."},
+      {"icon": "send", "title": "“ku ndodheni sakt?”", "text": "Adresa që keni vendosur ju."},
+      {"icon": "clock", "title": "“punoni te shtunen?”", "text": "Orari juaj, ashtu siç është."},
+      {"icon": "calendar", "title": "“ka vend te enjten?”", "text": "Vetëm orët e lira, direkt në kalendar."}
+    ]},
+    {"type": "bar", "text": "Pacient i ri: e enjte 17:00, seancë fizioterapie."},
+    {"type": "spacer"},
+    {"type": "quote", "text": "Katër pyetje. *Katër përgjigje.*"}
+  ],
+  "footer": ["Recepsionistja AI për sallone dhe klinika", "Na ndiqni →"]
+}
