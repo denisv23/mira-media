@@ -1,0 +1,20 @@
+{
+  "theme": "dark",
+  "headline": "Pacientja humbi rrugën.\n*Takimi është në 11:00.*",
+  "sub": "Shembull: një klinikë dentare, e shtunë në mëngjes.",
+  "blocks": [
+    {"type": "big", "text": "10:52", "side": "Ju jeni me një pacient tjetër. Telefoni është në tavolinë."},
+    {"type": "notif", "app": "whatsapp", "label": "Pacientja", "text": "jam te rrethrrotullimi, ku jeni sakt?", "when": "E shtunë · 10:52"},
+    {"type": "cards", "items": [
+      {"icon": "send", "title": "Mira, menjëherë", "text": "Adresa që keni vendosur ju, në shqip, në WhatsApp."}
+    ]},
+    {"type": "notif", "app": "whatsapp", "label": "Pacientja", "text": "e gjeta, faleminderit!", "when": "E shtunë · 10:56"},
+    {"type": "spacer"},
+    {"type": "quote", "text": "Askush nuk vonohet *për një adresë.*"}
+  ],
+  "cta": {
+    "headline": "Ju me pacientin. Mira me pyetjet.",
+    "pill": "Provojeni falas për 14 ditë",
+    "note": "Më shkruani MIRA në DM"
+  }
+}

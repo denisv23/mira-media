@@ -1,0 +1,16 @@
+{
+  "theme": "light",
+  "num": "06 / 07",
+  "headline": "Mesazhi i parë.\n*Dhe i fundit.*",
+  "sub": "Shembull: Parukeria Ana, e shtunë.",
+  "blocks": [
+    {"type": "cards", "items": [
+      {"icon": "clock", "title": "09:02 · “sa e keni fonin?”", "text": "Fön 500 L. Ka vend sot në 11:30."},
+      {"icon": "clock", "title": "21:47 · “sa e keni fonin?”", "text": "Fön 500 L. Ka vend të hënën në 10:00."}
+    ]},
+    {"type": "bar", "text": "2 takime të reja. Të dyja në orë të lira."},
+    {"type": "spacer"},
+    {"type": "quote", "text": "Ju lodheni. *Përgjigjja jo.*"}
+  ],
+  "footer": ["Recepsionistja AI për sallone dhe klinika", "Na ndiqni →"]
+}
