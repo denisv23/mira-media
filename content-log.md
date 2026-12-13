@@ -26,3 +26,4 @@
 2026-12-10 | post: E shtuna rezervohet të enjten mbrëma. | reel: “??” Klientja po pret ende. | not published (Facebook lock on Zapier app)
 2026-12-11 | post: Pacienti i ri pyet për gjithçka. | reel: Pyet të premten. Rezervon të hënën. | published fb
 2026-12-12 | post: Mesazhi i parë. Dhe i fundit. | reel: Pacientja humbi rrugën. Takimi është në 11:00. | published fb
+2026-12-13 | post: “Punoni më 31?” Këtë e vendosni ju. | reel: E diel mbrëma. Një pyetje, dy fundime. | published fb
