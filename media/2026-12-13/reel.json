@@ -1,0 +1,20 @@
+{
+  "theme": "light",
+  "headline": "E diel mbrëma.\n*Një pyetje, dy fundime.*",
+  "sub": "Shembull: një qendër estetike.",
+  "blocks": [
+    {"type": "notif", "app": "whatsapp", "label": "Kliente", "text": "sa kushton pastrimi i fytyres? ka vend te marten?", "when": "E diel · 20:40"},
+    {"type": "cards", "items": [
+      {"icon": "clock", "title": "Pa Mirën", "text": "Përgjigjja vjen të hënën. Klientja mund të ketë shkruar diku tjetër."},
+      {"icon": "check", "title": "Me Mirën", "text": "Në sekonda: çmimi nga lista juaj dhe një orë e lirë të martën."}
+    ]},
+    {"type": "notif", "app": "telegram", "label": "Rezervim i ri", "text": "Pastrim fytyre · e martë 17:00 · rezervuar nga Mira.", "when": "E diel · 20:42"},
+    {"type": "spacer"},
+    {"type": "quote", "text": "Klientja vendos sonte, *jo të hënën.*"}
+  ],
+  "cta": {
+    "headline": "Ju pushoni të dielën. Mira përgjigjet.",
+    "pill": "Provojeni falas për 14 ditë",
+    "note": "Më shkruani MIRA në DM"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "theme": "dark",
+  "num": "07 / 07",
+  "headline": "“Punoni më 31?”\n*Këtë e vendosni ju.*",
+  "sub": "Shembull: një berber, e diel paradite.",
+  "blocks": [
+    {"type": "big", "text": "31.12", "side": "Pyetjet për festat kanë nisur."},
+    {"type": "chat", "messages": [
+      {"from": "client", "text": "punoni me 31? dua nje qethje para darkes", "time": "11:14"},
+      {"from": "mira", "text": "Orarin e 31 dhjetorit nuk e kam në listë. Do t'ju shkruajë vetë berberi.", "time": "11:14"}
+    ]},
+    {"type": "bar", "text": "Klienti pyet për 31 dhjetor. Përgjigjuni vetë."},
+    {"type": "spacer"},
+    {"type": "quote", "text": "Mira nuk shpik *orare festash.*"}
+  ],
+  "footer": ["Recepsionistja AI për sallone dhe klinika", "Na ndiqni →"]
+}
