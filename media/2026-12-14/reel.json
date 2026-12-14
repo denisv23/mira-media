@@ -1,0 +1,20 @@
+{
+  "theme": "dark",
+  "headline": "Klientët janë në WhatsApp.\n*Edhe Mira.*",
+  "sub": "Shembull: një klinikë dentare.",
+  "blocks": [
+    {"type": "notif", "app": "whatsapp", "label": "Pacient", "text": "pershendetje, sa kushton nje mbushje? ka vend kete jave?", "when": "E hënë · 19:05"},
+    {"type": "cards", "items": [
+      {"icon": "chat", "title": "Asgjë e re për pacientin", "text": "Shkruan në WhatsApp, si gjithmonë."},
+      {"icon": "lang", "title": "Në shqip, si shkruan ai", "text": "Pa ë, pa ç, me shkurtime. Mira e kupton."},
+      {"icon": "clock", "title": "Përgjigje në sekonda", "text": "Çmimi nga lista juaj, orët e lira, 24/7."}
+    ]},
+    {"type": "spacer"},
+    {"type": "quote", "text": "Pacienti nuk ndryshon zakon. *Ju fitoni kohë.*"}
+  ],
+  "cta": {
+    "headline": "Aty ku klientët tuaj shkruajnë tashmë.",
+    "pill": "Provojeni falas për 14 ditë",
+    "note": "Më shkruani MIRA në DM"
+  }
+}

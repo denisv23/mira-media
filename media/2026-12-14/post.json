@@ -1,0 +1,17 @@
+{
+  "theme": "light",
+  "num": "01 / 07",
+  "headline": "E hënë. Salloni mbyllur.\n*Pyetjet, jo.*",
+  "sub": "Shembull: një parukeri, dita e pushimit.",
+  "blocks": [
+    {"type": "chat", "messages": [
+      {"from": "client", "text": "jeni hapur sot? dua te pres floket", "time": "10:15"},
+      {"from": "mira", "text": "Sot jemi mbyllur. Nesër ka vend në 10:00 ose 16:30.", "time": "10:15"},
+      {"from": "client", "text": "16:30", "time": "10:16"},
+      {"from": "booked", "text": "Prerje flokësh · e martë, 16:30"}
+    ]},
+    {"type": "spacer"},
+    {"type": "quote", "text": "Ju pushoni. *Klientja ka orën e saj.*"}
+  ],
+  "footer": ["Recepsionistja AI për sallone dhe klinika", "Na ndiqni →"]
+}
