@@ -23,3 +23,21 @@ Dhjetori është muaji i dhuratave, dhe idetë shpesh vijnë pasi keni mbyllur. 
 Provojeni falas për 14 ditë. Më shkruani MIRA në DM.
 
 #estetike #sallon #dhurata #biznesivogel #fier #shqiperi
+
+## Reel 3D (me kërkesë) — Sa klientë humbet ndërkohë që je duke punuar?
+
+Telefoni bie. Mesazhet shtohen. Ti je duke punuar. ✂️
+
+Po sikur dikush të kujdesej për rezervimet e tua?
+
+Njihu me Mirën, recepsionisten tënde virtuale.
+
+🔴 Përgjigje në shqip
+🔴 Rezervime përmes WhatsApp-it
+🔴 Më shumë kohë për klientët e tu
+
+🎁 Provoje falas për 14 ditë.
+
+📩 Na shkruaj MIRA në DM.
+
+#PyetMiren #BiznesShqiptar #Parukeri #Berber #Fier
