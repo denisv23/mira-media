@@ -1,0 +1,14 @@
+{
+  "theme": "dark",
+  "num": "02 / 07",
+  "headline": "Tri njoftime.\n*Vetëm një ju kërkon.*",
+  "sub": "Shembull: telefoni i një berberi, e martë pasdite.",
+  "blocks": [
+    {"type": "notif", "app": "telegram", "label": "Rezervim i ri", "text": "Qethje · e mërkurë 10:30 · rezervuar nga Mira.", "when": "E martë · 13:05"},
+    {"type": "notif", "app": "telegram", "label": "Rezervim i ri", "text": "Qethje dhe mjekër · e enjte 18:00 · rezervuar nga Mira.", "when": "E martë · 14:20"},
+    {"type": "notif", "app": "telegram", "label": "Ju kërkon një klient", "text": "Pyet për ngjyrosje mjekre. Nuk është në listë. Shkruajini vetë.", "when": "E martë · 15:40"},
+    {"type": "spacer"},
+    {"type": "quote", "text": "Dy i lexoni. *Njërit i përgjigjeni.*"}
+  ],
+  "footer": ["Recepsionistja AI për sallone dhe klinika", "Na ndiqni →"]
+}

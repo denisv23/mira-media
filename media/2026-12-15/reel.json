@@ -1,0 +1,20 @@
+{
+  "theme": "light",
+  "headline": "Një dhuratë për gruan.\n*Rezervuar në 22:16.*",
+  "sub": "Shembull: një qendër estetike, e martë mbrëma.",
+  "blocks": [
+    {"type": "chat", "messages": [
+      {"from": "client", "text": "dua nje trajtim fytyre per gruan, te premten. eshte surprize", "time": "22:15"},
+      {"from": "mira", "text": "Sa bukur! Trajtimi i fytyrës kushton 3000 L. Të premten ka vend në 11:00 ose 17:30.", "time": "22:15"},
+      {"from": "client", "text": "17:30 shume mire", "time": "22:16"},
+      {"from": "booked", "text": "Trajtim fytyre · e premte, 17:30"}
+    ]},
+    {"type": "spacer"},
+    {"type": "quote", "text": "Ideja i erdhi në 22:15. *Qendra ishte mbyllur. Mira jo.*"}
+  ],
+  "cta": {
+    "headline": "Dhuratat vendosen mbrëmjeve. Mira përgjigjet.",
+    "pill": "Provojeni falas për 14 ditë",
+    "note": "Më shkruani MIRA në DM"
+  }
+}
