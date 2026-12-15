@@ -29,4 +29,4 @@
 2026-12-13 | post: “Punoni më 31?” Këtë e vendosni ju. | reel: E diel mbrëma. Një pyetje, dy fundime. | published fb
 2026-12-14 | post: E hënë. Salloni mbyllur. Pyetjet, jo. | reel: Klientët janë në WhatsApp. Edhe Mira. | published fb
 2026-12-15 | post: Tri njoftime. Vetëm një ju kërkon. | reel: Një dhuratë për gruan. Rezervuar në 22:16. | published fb
-2026-12-15 | reel-3d: Sa klientë humbet ndërkohë që je duke punuar? (3D, parukeri, me kërkesë) | published
+2026-12-15 | reel-3d: Sa klientë humbet ndërkohë që je duke punuar? (3D, parukeri, me kërkesë) | published fb
