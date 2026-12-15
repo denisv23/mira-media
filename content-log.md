@@ -28,3 +28,4 @@
 2026-12-12 | post: Mesazhi i parë. Dhe i fundit. | reel: Pacientja humbi rrugën. Takimi është në 11:00. | published fb
 2026-12-13 | post: “Punoni më 31?” Këtë e vendosni ju. | reel: E diel mbrëma. Një pyetje, dy fundime. | published fb
 2026-12-14 | post: E hënë. Salloni mbyllur. Pyetjet, jo. | reel: Klientët janë në WhatsApp. Edhe Mira. | published fb
+2026-12-15 | post: Tri njoftime. Vetëm një ju kërkon. | reel: Një dhuratë për gruan. Rezervuar në 22:16. | published fb
