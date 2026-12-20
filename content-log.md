@@ -32,3 +32,4 @@
 2026-12-15 | reel-3d: Sa klientë humbet ndërkohë që je duke punuar? (3D, parukeri, me kërkesë) | published fb
 2026-12-17 | reel-demo: I shkrova Mirës si klientja më e nxituar (plani nr. 2, publikuar një ditë më herët) | published ig
 2026-12-18 | karusel | Çfarë është Mira? (plani nr. 3, publikuar më herët me kërkesë) | published ig
+2026-12-20 | reel: Berberi me 8 duar (animacion humor, me kërkesë) | published ig
